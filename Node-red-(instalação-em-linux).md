@@ -1,41 +1,41 @@
-Testado em ubuntu 16.04LTS
+Tested on ubuntu 16.04LTS
 
-# 1º passo
+# 1º Step
 
-instalar o Node Package Manager (npm):
+Install the Node Package Manager (npm):
 
     $  sudo apt-get install npm
 
-para verificar se foi corretamente instalado:
+To verify the install was successful:
 
     $  npm -v
 
     3.5.2
 
-### Opção 1 (instalar nodejs v4.2.6) mais fácil mas não se se funciona pq é uma versão mais antiga que a recomendada para o Node Red - testar
-instalar o nodejs:
+### Option 1 (install nodejs v4.2.6) easier but i do not know if it works because it is an older version than the recommended for the Node Red - need to be tested
+Install the nodejs:
 
     $  sudo apt-get install nodejs-legacy
 
-para verificar se foi corretamente instalado:
+To verify the install was successful:
 
     $  node -v
 
     v4.2.6
 
-### Opção 2 (instalar nodejs v10.15.3)
-Fazer o download atravez da pagina:
+### Option 2 (install nodejs v10.15.3)
+Go to the official and download the version you need:
     [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
-No meu caso para [Linux(x64)](https://nodejs.org/dist/v10.15.3/node-v10.15.3-linux-x64.tar.xz)
+In my case [Linux(x64)](https://nodejs.org/dist/v10.15.3/node-v10.15.3-linux-x64.tar.xz)
 
-Na pasta do download
+In the download folder:
 
-    (no meu caso com a versão node-v10.15.3-linux-x64)
+    (in my case i need the version node-v10.15.3-linux-x64)
     $  tar xf node-v10.15.3-linux-x64.tar.xz
     $  sudo ln -s `pwd`node-v10.15.3-linux-x64/bin/node /usr/bin/node
 
-para verificar se foi corretamente instalado:
+To verify the install was successful:
 
     $  node -v
 
@@ -44,12 +44,12 @@ para verificar se foi corretamente instalado:
 
 ***
 
-# 2º passo (Instalar o [Node Red](https://nodered.org/docs/getting-started/))
-Instalar:
+# 2º Step (Install the [Node Red](https://nodered.org/docs/getting-started/))
+Install:
 
     $  sudo npm install -g --unsafe-perm node-red
 
-para verificar se foi corretamente instalado:
+To verify the install was successful:
 
     $  node-red --help
 
@@ -59,7 +59,7 @@ para verificar se foi corretamente instalado:
 
 ***
 
-# 3º passo (Opcional)
-Permitir a porta no firewall:
+# 3º Step (Optional)
+Open up a port on our firewall:
 
     $ sudo ufw allow 1880

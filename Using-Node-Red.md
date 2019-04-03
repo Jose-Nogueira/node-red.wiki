@@ -6,8 +6,13 @@ You can start the Node Red with:
     $  node-red 
 
 and on you browser 
+* Deploy page
 
     localhost:1880
+
+* UI page (if you are using the node-red-dashboard)
+
+    localhost:1880/ui
 
 This is gone a use the default settings for your user login on your PC. You can find the file settings and the actual flow description on the folder `~/.node-red/`.
 

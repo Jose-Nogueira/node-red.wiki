@@ -10,7 +10,7 @@ para verificar se foi corretamente instalado:
 
     3.5.2
 
-### Opção 1 (instalar nodejs v4.2.6)
+### Opção 1 (instalar nodejs v4.2.6) mais fácil mas não se se funciona pq é uma versão mais antiga que a recomendada para o Node Red - testar
 instalar o nodejs:
 
     $  sudo apt-get install nodejs-legacy

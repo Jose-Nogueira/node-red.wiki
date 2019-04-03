@@ -11,7 +11,7 @@ To verify the install was successful:
     3.5.2
 
 ### Option 1 (install nodejs v10.15.3) easier
-Install the nodejs on ubuntu for others systems you can find more information [here](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions-enterprise-linux-fedora-and-snap-packages), for Debian and Ubuntu based Linux distributions [here](https://github.com/nodesource/distributions/blob/master/README.md):
+Install the nodejs on ubuntu for others systems you can find more information [here](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions-enterprise-linux-fedora-and-snap-packages), for Debian and Ubuntu based Linux distributions more information [here](https://github.com/nodesource/distributions/blob/master/README.md):
 
     $  curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash - sudo apt-get install -y nodejs
 

@@ -1,3 +1,5 @@
+Testado em ubuntu 16.04LTS
+
 # 1º passo
 
 instalar o Node Package Manager (npm):

@@ -1,5 +1,5 @@
 
-### 1º passo
+# 1º passo
 
 instalar o Node Package Manager (npm):
 
@@ -11,7 +11,7 @@ para verificar se foi corretamente instalado:
 
     3.5.2
 
-## Opção 1 (instalar nodejs v4.2.6)
+### Opção 1 (instalar nodejs v4.2.6)
 instalar o nodejs:
 
     $  sudo apt-get install nodejs-legacy
@@ -22,7 +22,7 @@ para verificar se foi corretamente instalado:
 
     v4.2.6
 
-## Opção 2 (instalar nodejs v10.15.3)
+### Opção 2 (instalar nodejs v10.15.3)
 Fazer o download atravez da pagina:
     [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 

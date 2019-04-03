@@ -32,3 +32,13 @@ For example:
 * use other flow file you as created on the `flowFile: 'flows.json',`;
 * you can add a login page to you node red deploy page `adminAuth:`, you have a full example on the default setting.js file. For the password you need to convert your pass to hash code the node red use bcrypt. Alternatively you can login using Github or Twitter. By default you not have login page.
 * and more...
+
+### Also you can add more modules, like node-red-dashboard and more
+You can install by the terminal 
+
+    $ npm install node-red-dashboard
+
+and for other modules you can find in [Node-RED Library](https://flows.nodered.org/?num_pages=1).
+Or you can install by the Deploy page, in the menu click on `Manage palette` and go to the tab install, find and click on install
+
+![Manage palette](https://raw.githubusercontent.com/Jose-Nogueira/node-red/master/modulos.png)

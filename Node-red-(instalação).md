@@ -1,4 +1,3 @@
-
 # 1º passo
 
 instalar o Node Package Manager (npm):
@@ -28,6 +27,7 @@ Fazer o download atravez da pagina:
 
 Na pasta do download
 
+    (no meu caso com a versão node-v10.15.3-linux-x64)
     $  tar xf node-v10.15.3-linux-x64.tar.xz
     $  cd node-v10.15.3-linux-x64/bin/
     $  sudo ln -s node /usr/bin/node
@@ -37,3 +37,16 @@ para verificar se foi corretamente instalado:
     $  node -v
 
     v10.15.3
+
+
+# 2º passo (Instalar o [Node Red](https://nodered.org/docs/getting-started/))
+Instalar:
+
+    $  sudo npm install -g --unsafe-perm node-red
+
+para verificar se foi corretamente instalado:
+
+    $  node-red --help
+
+    Node-RED v0.20.3
+    ...

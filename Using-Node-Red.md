@@ -39,6 +39,7 @@ You can install by the terminal
     $ npm install node-red-dashboard
 
 and for other modules you can find in [Node-RED Library](https://flows.nodered.org/?num_pages=1).
+
 Or you can install by the Deploy page, in the menu click on `Manage palette` and go to the tab install, find and click on install
 
 ![Manage palette](https://raw.githubusercontent.com/Jose-Nogueira/node-red/master/modulos.png)

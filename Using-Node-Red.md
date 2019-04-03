@@ -1,0 +1,25 @@
+
+# Staring Node Red 
+
+You can start the Node Red with:
+
+    $  node-red 
+
+and on you browser 
+
+    localhost:1880
+
+This is gone a use the default settings for your user login on your PC. You can find the file settings and the actual flow description on the folder `~/.node-red/`.
+
+Alternatively you can start the Node Red passing the files you want
+
+    $   node-red [-v] [-?] [--settings settings.js] [--userDir DIR]
+                [--port PORT] [--title TITLE] [--safe] [flows.json]
+
+In the setting file, by default `~/.node-red/settings.js`, you can change some parameters like you want.
+
+For example:
+* change the default port on the ` uiPort: process.env.PORT || 1880,`, the default is 1880;
+* use other flow file you as created on the `flowFile: 'flows.json',`;
+* you can add a login page to you node red deploy page `adminAuth:`, you have a full example on the default setting.js file. For the password you need to convert your pass to hash code the node red use bcrypt. Alternatively you can login using Github or Twitter.
+* and more...

@@ -5,7 +5,7 @@ You can start the Node Red with:
 
     $  node-red 
 
-and on you browser 
+and on you browser: 
 * Deploy page
 
     `localhost:1880`

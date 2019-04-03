@@ -40,6 +40,8 @@ para verificar se foi corretamente instalado:
     v10.15.3
 
 
+***
+
 # 2º passo (Instalar o [Node Red](https://nodered.org/docs/getting-started/))
 Instalar:
 
@@ -51,3 +53,11 @@ para verificar se foi corretamente instalado:
 
     Node-RED v0.20.3
     ...
+
+
+***
+
+# 3º passo (Opcional)
+Permitir a porta no firewall:
+
+    $ sudo ufw allow 1880

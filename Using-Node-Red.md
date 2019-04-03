@@ -10,7 +10,7 @@ and on you browser
 
     `localhost:1880`
 
-* UI page (if you are using the node-red-dashboard)
+* UI page (if you are using the node-red-dashboard, if not, the page does not exist)
 
     `localhost:1880/ui`
 

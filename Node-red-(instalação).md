@@ -27,9 +27,10 @@ Fazer o download atravez da pagina:
     [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
 Na pasta do download
+
     $  tar xf node-v10.15.3-linux-x64.tar.xz
     $  cd node-v10.15.3-linux-x64/bin/
-    $  ln -s node /usr/bin/node
+    $  sudo ln -s node /usr/bin/node
 
 para verificar se foi corretamente instalado:
 

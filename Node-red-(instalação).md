@@ -25,12 +25,13 @@ para verificar se foi corretamente instalado:
 Fazer o download atravez da pagina:
     [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
+No meu caso para [Linux(x64)](https://nodejs.org/dist/v10.15.3/node-v10.15.3-linux-x64.tar.xz)
+
 Na pasta do download
 
     (no meu caso com a versão node-v10.15.3-linux-x64)
     $  tar xf node-v10.15.3-linux-x64.tar.xz
-    $  cd node-v10.15.3-linux-x64/bin/
-    $  sudo ln -s node /usr/bin/node
+    $  sudo ln -s `pwd`node-v10.15.3-linux-x64/bin/node /usr/bin/node
 
 para verificar se foi corretamente instalado:
 

@@ -10,9 +10,13 @@ and on you browser:
 
     `localhost:1880`
 
+![Deploy page](https://raw.githubusercontent.com/Jose-Nogueira/node-red/master/node%20red.png)
+
 * UI page (if you are using the node-red-dashboard, if not, this page does not exist)
 
     `localhost:1880/ui`
+
+![UI pag](https://raw.githubusercontent.com/Jose-Nogueira/node-red/master/ui.png)
 
 This is gone a use the default settings for your user login on your PC. You can find the file settings and the actual flow description on the folder `~/.node-red/`.
 

@@ -12,16 +12,17 @@ To verify the install was successful:
 
     3.5.2
 
-### Option 1 (install nodejs v4.2.6) easier but i do not know if it works because it is an older version than the recommended for the Node Red - need to be tested
-Install the nodejs:
+### Option 1 (install nodejs v10.15.3) easier
+Install the nodejs on ubuntu for others systems you can find more information [here](https://github.com/nodesource/distributions/blob/master/README.md):
 
-    $  sudo apt-get install nodejs-legacy
+    $  curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash - sudo apt-get install -y nodejs
+
 
 To verify the install was successful:
 
     $  node -v
 
-    v4.2.6
+    v10.15.3
 
 ### Option 2 (install nodejs v10.15.3)
 Go to the official and download the version you need:
@@ -33,7 +34,7 @@ In the download folder:
 
     (in my case i need the version node-v10.15.3-linux-x64)
     $  tar xf node-v10.15.3-linux-x64.tar.xz
-    $  sudo ln -s `pwd`node-v10.15.3-linux-x64/bin/node /usr/bin/node
+    $  sudo ln -s `pwd`/node-v10.15.3-linux-x64/bin/node /usr/bin/node
 
 To verify the install was successful:
 

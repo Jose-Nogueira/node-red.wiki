@@ -48,8 +48,6 @@ allow_anonymous false
 password_file /etc/mosquitto/passwd
 ```
 
-* 
-
 # 3ª Step (Optional)
 Open up a port on our firewall:
 

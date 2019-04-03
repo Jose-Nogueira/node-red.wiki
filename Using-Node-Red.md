@@ -21,5 +21,5 @@ In the setting file, by default `~/.node-red/settings.js`, you can change some p
 For example:
 * change the default port on the ` uiPort: process.env.PORT || 1880,`, the default is 1880;
 * use other flow file you as created on the `flowFile: 'flows.json',`;
-* you can add a login page to you node red deploy page `adminAuth:`, you have a full example on the default setting.js file. For the password you need to convert your pass to hash code the node red use bcrypt. Alternatively you can login using Github or Twitter.
+* you can add a login page to you node red deploy page `adminAuth:`, you have a full example on the default setting.js file. For the password you need to convert your pass to hash code the node red use bcrypt. Alternatively you can login using Github or Twitter. By default you not have login page.
 * and more...

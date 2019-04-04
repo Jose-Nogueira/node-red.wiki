@@ -5,7 +5,7 @@ You can start the Node Red with:
 
     $  node-red 
 
-and on you browser: 
+and on your browser: 
 * Deploy page
 
     `localhost:1880`
@@ -18,14 +18,14 @@ and on you browser:
 
 ![UI pag](https://raw.githubusercontent.com/Jose-Nogueira/node-red/master/ui.png)
 
-This is gone a use the default settings for your user login on your PC. You can find the file settings and the actual flow description on the folder `~/.node-red/`.
+This is going to use the default settings for your user login on your PC. You can find the file settings and the actual flow description on the folder `~/.node-red/`.
 
 Alternatively you can start the Node Red passing the files you want
 
     $   node-red [-v] [-?] [--settings settings.js] [--userDir DIR]
                 [--port PORT] [--title TITLE] [--safe] [flows.json]
 
-In the setting file, by default `~/.node-red/settings.js`, you can change some parameters like you want.
+In the setting file, by default `~/.node-red/settings.js`, you can change some parameters as you want.
 
 For example:
 * change the default port on the ` uiPort: process.env.PORT || 1880,`, the default is 1880;

@@ -11,12 +11,12 @@ To verify the install was successful:
     3.5.2
 
 ### Option 1 (install nodejs v10.15.3) easier
-Install the nodejs on ubuntu for others systems you can find more information [here](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions-enterprise-linux-fedora-and-snap-packages), for Debian and Ubuntu based Linux distributions more information [here](https://github.com/nodesource/distributions/blob/master/README.md):
+Install the nodejs on ubuntu for others systems, you can find more information [here](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions-enterprise-linux-fedora-and-snap-packages), for Debian and Ubuntu based Linux distributions more information [here](https://github.com/nodesource/distributions/blob/master/README.md):
 
     $  curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash - sudo apt-get install -y nodejs
 
 
-To verify the install was successful:
+To verify if the installation was successful:
 
     $  node -v
 
@@ -34,7 +34,7 @@ In the download folder:
     $  tar xf node-v10.15.3-linux-x64.tar.xz
     $  sudo ln -s `pwd`/node-v10.15.3-linux-x64/bin/node /usr/bin/node
 
-To verify the install was successful:
+To verify if the installation was successful:
 
     $  node -v
 
@@ -48,7 +48,7 @@ Install:
 
     $  sudo npm install -g --unsafe-perm node-red
 
-To verify the install was successful:
+To verify if the installation was successful:
 
     $  node-red --help
 
@@ -59,6 +59,6 @@ To verify the install was successful:
 ***
 
 # 3º Step (Optional)
-Open up a port on our firewall:
+Open up a port on your firewall:
 
     $ sudo ufw allow 1880
